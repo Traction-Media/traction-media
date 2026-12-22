@@ -93,3 +93,5 @@ footer a:hover{color:var(--yellow)}
 }
 @media(max-width:480px){.grid-list{grid-template-columns:1fr}.brand img{height:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
+
+.cookie[hidden]{display:none}
