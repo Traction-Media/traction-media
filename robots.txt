@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tractionmedia.es/sitemap.xml
